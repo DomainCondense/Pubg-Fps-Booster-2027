@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "game": "PUBG: BATTLEGROUNDS",
+  "process": "TslGame.exe",
+  "default_preset": "competitive",
+  "presets": {
+    "balanced": {
+      "label": "Balanced",
+      "target_hz": 60,
+      "priority": "above-normal",
+      "frame_pacing": true,
+      "game_dvr": false,
+      "fullscreen_optimizations": false,
+      "screen_scale": 100,
+      "anti_aliasing": "low",
+      "post_processing": "low",
+      "shadows": "low",
+      "textures": "medium",
+      "effects": "low",
+      "foliage": "low",
+      "view_distance": "medium"
+    },
+    "competitive": {
+      "label": "Competitive",
+      "target_hz": 144,
+      "priority": "high",
+      "frame_pacing": true,
+      "game_dvr": false,
+      "fullscreen_optimizations": false,
+      "screen_scale": 100,
+      "anti_aliasing": "very-low",
+      "post_processing": "very-low",
+      "shadows": "very-low",
+      "textures": "high",
+      "effects": "very-low",
+      "foliage": "very-low",
+      "view_distance": "medium"
+    },
+    "esports": {
+      "label": "Esports",
+      "target_hz": 240,
+      "priority": "high",
+      "frame_pacing": true,
+      "game_dvr": false,
+      "fullscreen_optimizations": false,
+      "screen_scale": 100,
+      "anti_aliasing": "very-low",
+      "post_processing": "very-low",
+      "shadows": "very-low",
+      "textures": "high",
+      "effects": "very-low",
+      "foliage": "very-low",
+      "view_distance": "low"
+    }
+  }
+}
